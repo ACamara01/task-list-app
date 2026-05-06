@@ -32,7 +32,7 @@ function TaskList() {
 
     return (
         <div className="list-container">
-            <h1 className="list-title">Task List: {items.length}</h1>
+            <h1 className="list-title">Task List</h1>
 
             <div className="list-input">
                 <input
